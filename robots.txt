@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://pov-nft-method-ca3219456.vercel.app/sitemap.xml
